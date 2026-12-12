@@ -1,0 +1,177 @@
+{
+  "name": "sarms",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Student Academic and Records Management System",
+  "author": "Sam Franco Byiringiro",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "concurrently -k \"vite --host 127.0.0.1\" \"wait-on http://127.0.0.1:5173 && electron .\"",
+    "build": "vite build",
+    "lint": "eslint .",
+    "start": "electron .",
+    "preview": "vite preview",
+    "dist": "npm run build && electron-builder",
+    "electron:build": "electron-builder --win nsis",
+    "release": "npm run build && electron-builder --win nsis --mac dmg zip --linux AppImage deb rpm --publish always",
+    "electron:win": "npm run build && electron-builder --win nsis",
+    "electron:mac": "npm run build && electron-builder --mac dmg zip",
+    "electron:linux": "npm run build && electron-builder --linux AppImage deb rpm",
+    "electron:all": "npm run build && electron-builder --win nsis --mac dmg zip --linux AppImage deb rpm"
+  },
+  "build": {
+    "appId": "com.sarms.academic",
+    "productName": "SARMS",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "build/logo.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "forceCodeSigning": true
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ],
+      "icon": "build/logo.icns",
+      "category": "public.app-category.education",
+      "hardenedRuntime": true,
+      "gatekeeperAssess": false
+    },
+    "dmg": {
+      "sign": false
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        },
+        {
+          "target": "deb",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        },
+        {
+          "target": "rpm",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ],
+      "icon": "build/icons",
+      "category": "Education",
+      "maintainer": "SAM FRANCO B",
+      "synopsis": "Student Academics and Records Management System"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "SARMS",
+      "menuCategory": "Education",
+      "installerIcon": "build/logo.ico",
+      "uninstallerIcon": "build/logo.ico",
+      "installerHeaderIcon": "build/logo.ico",
+      "runAfterFinish": true,
+      "license": "LICENSE.txt",
+      "include": "build/installer.nsh",
+      "language": "1033",
+      "packElevateHelper": true,
+      "artifactName": "${productName}-Setup-${version}-${arch}.${ext}",
+      "differentialPackage": true,
+      "installerLanguages": [
+        "en_US",
+        "fr_FR"
+      ],
+      "displayLanguageSelector": true,
+      "uninstallDisplayName": "${productName}",
+      "warningsAsErrors": false,
+      "allowElevation": true,
+      "deleteAppDataOnUninstall": false
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "Anco-Sam-Franco-B",
+        "repo": "https://github.com/Anco-Sam-Franco-B/SARMS_Desktop_APP.git"
+      }
+    ]
+  },
+  "dependencies": {
+    "@react-pdf/renderer": "^4.9.0",
+    "aos": "^2.3.4",
+    "axios": "^1.21.1",
+    "electron-updater": "^6.8.11",
+    "exceljs": "^3.4.0",
+    "file-saver": "^2.0.5",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
+    "lucide-react": "^1.70.0",
+    "papaparse": "^5.7.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-pdf": "^11.0.0",
+    "react-router-dom": "^7.18.5",
+    "recharts": "^3.10.1",
+    "socket.io-client": "^4.8.4",
+    "xlsx": "^0.18.5",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "autoprefixer": "^10.6.2",
+    "concurrently": "^10.0.7",
+    "electron": "^45.2.3",
+    "electron-builder": "^26.18.0",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.7",
+    "globals": "^17.13.0",
+    "postcss": "^8.5.32",
+    "tailwindcss": "^3.4.19",
+    "vite": "^8.3.6",
+    "wait-on": "^9.5.1"
+  }
+}

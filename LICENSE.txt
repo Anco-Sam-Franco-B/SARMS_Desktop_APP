@@ -1,0 +1,207 @@
+# SARMS — SOFTWARE LICENSE AGREEMENT
+
+**Student Academic & Records Management System (SARMS)**
+
+**Software Version:** 1.0.0  
+**Copyright Year:** 2026  
+**Copyright Holder:** Sam Franco Byiringiro  
+**Software Name:** SARMS  
+**License Type:** Proprietary Software License  
+**Effective Date:** November 8, 2026
+
+Copyright © 2026 Sam Franco Byiringiro. All Rights Reserved.
+
+---
+
+## 1. INTRODUCTION
+
+This Software License Agreement ("Agreement") governs the installation, access, and use of the Student Academic & Records Management System ("SARMS" or "Software").
+
+SARMS is an academic and institutional management application designed to support educational institutions in managing student records, academic activities, administrative operations, and related institutional information.
+
+By installing, accessing, copying, or using this Software, you acknowledge that you have read, understood, and agreed to the terms and conditions of this Agreement.
+
+If you do not agree with these terms, you must not install, copy, or use the Software.
+
+## 2. COPYRIGHT AND OWNERSHIP
+
+SARMS and its original components are protected by applicable copyright and intellectual property laws.
+
+The Software, including its original source code, application structure, interface designs, documentation, graphics, branding, and associated materials, is the intellectual property of:
+
+**Copyright Holder:** Sam Franco Byiringiro.
+
+Unless expressly stated otherwise in a separate written agreement, all rights, title, and interest in the original Software remain with the copyright holder.
+
+This Agreement does not transfer ownership of the Software to the user.
+
+Third-party libraries, frameworks, and components remain subject to their respective licenses.
+
+## 3. LICENSE GRANT
+
+Subject to compliance with this Agreement, the copyright holder grants the user a limited, non-exclusive, non-transferable, and revocable license to:
+
+1. Install SARMS on compatible computers.
+2. Execute and use the Software for authorized academic and administrative activities.
+3. Maintain institutional student and academic records.
+4. Create backups of institutional data.
+5. Use the Software within an authorized educational institution.
+6. Access features and functionality provided by the licensed version.
+
+This license does not grant ownership of the Software or its underlying intellectual property.
+
+## 4. RESTRICTIONS
+
+Unless expressly authorized in writing by the copyright holder, users must not:
+
+1. Sell, rent, lease, sublicense, or commercially redistribute the Software.
+2. Publish or distribute unauthorized copies of the Software.
+3. Reverse engineer, decompile, or disassemble the Software, except where applicable law permits.
+4. Modify, adapt, or create derivative versions of the Software for unauthorized distribution.
+5. Remove copyright notices, ownership statements, or proprietary markings.
+6. Claim authorship or ownership of the original Software.
+7. Use the Software for unlawful activities.
+8. Circumvent security mechanisms or access controls.
+9. Distribute modified versions under the original author's identity.
+10. Use the Software in a manner that violates applicable laws or regulations.
+
+## 5. USER RESPONSIBILITIES
+
+Users and authorized institutions are responsible for:
+
+- Maintaining the confidentiality of account credentials.
+- Restricting access to authorized personnel.
+- Protecting institutional and student information.
+- Maintaining appropriate backups.
+- Ensuring that information entered into the Software is accurate.
+- Using the Software in accordance with applicable education, privacy, and data protection laws.
+- Preventing unauthorized access to institutional systems.
+
+The copyright holder does not automatically receive access to institutional records simply because an institution uses SARMS.
+
+## 6. DATA PROTECTION AND PRIVACY
+
+SARMS may process information relating to students, teachers, administrators, academic performance, attendance, financial records, and other institutional activities.
+
+The institution deploying SARMS is responsible for determining the lawful basis for collecting and processing such information and for complying with applicable data protection requirements.
+
+The institution must implement appropriate technical and organizational safeguards to protect personal information.
+
+Users must not disclose, distribute, or access personal information without appropriate authorization.
+
+Where SARMS integrates with external services, those services may be governed by separate privacy policies and terms of service.
+
+## 7. BACKUPS AND DATA MANAGEMENT
+
+The user or institution is responsible for maintaining secure and reliable backups of important institutional information.
+
+The user should periodically verify that backups can be restored.
+
+Uninstalling SARMS should not be assumed to create, preserve, or restore a backup automatically.
+
+The copyright holder is not responsible for data loss resulting from improper system configuration, hardware failure, unauthorized access, accidental deletion, or failure to maintain backups.
+
+## 8. SOFTWARE UPDATES AND MODIFICATIONS
+
+The copyright holder may release updates, improvements, patches, and new versions of SARMS.
+
+Updates may introduce new features, modify existing functionality, or address technical and security issues.
+
+The copyright holder is not obligated to provide updates, maintenance, technical support, or future versions unless agreed separately in writing.
+
+## 9. THIRD-PARTY SOFTWARE
+
+SARMS may incorporate or depend on third-party software, open-source packages, libraries, frameworks, and external services.
+
+Such components remain the property of their respective authors and licensors.
+
+Their use is governed by the applicable third-party licenses.
+
+Nothing in this Agreement overrides or replaces the terms of those licenses.
+
+## 10. LIMITED WARRANTY
+
+To the maximum extent permitted by applicable law, SARMS is provided "AS IS" and "AS AVAILABLE".
+
+The copyright holder does not guarantee that:
+
+- The Software will operate without interruptions.
+- All defects or errors will be corrected.
+- The Software will be compatible with every hardware or software configuration.
+- The Software will satisfy every institutional requirement.
+- The Software will be completely free from security vulnerabilities.
+
+Any warranties that cannot legally be excluded remain applicable.
+
+## 11. LIMITATION OF LIABILITY
+
+To the maximum extent permitted by applicable law, the copyright holder shall not be liable for indirect, incidental, special, consequential, or punitive damages arising from the use or inability to use SARMS.
+
+This includes, where legally permissible:
+
+- Loss of institutional records.
+- Loss of academic information.
+- Business interruption.
+- Unauthorized access resulting from inadequate security practices.
+- Loss of profits or institutional revenue.
+- Hardware or software failures.
+
+Nothing in this Agreement excludes liability that cannot legally be excluded under applicable law.
+
+## 12. TERMINATION
+
+This license remains effective until terminated.
+
+The copyright holder may terminate the license if the user materially violates this Agreement, subject to applicable law.
+
+Upon termination, the user must stop unauthorized use and distribution of the Software.
+
+Termination does not automatically transfer ownership of institutional data to the copyright holder or authorize the destruction of such data.
+
+## 13. INTELLECTUAL PROPERTY AND TRADEMARKS
+
+The SARMS name, original branding, logos, and associated visual identity may be protected by intellectual property laws.
+
+Users must not represent themselves as the original developer or copyright holder without authorization.
+
+Institutional records entered into SARMS remain subject to the applicable rights and responsibilities of the institution and individuals concerned.
+
+## 14. GOVERNING LAW
+
+This Agreement shall be interpreted in accordance with applicable laws governing intellectual property, software licensing, privacy, and electronic transactions.
+
+Any applicable jurisdiction and dispute-resolution arrangements should be established in a separate written agreement where necessary.
+
+## 15. CHANGES TO THIS AGREEMENT
+
+The copyright holder reserves the right to publish revised versions of this Agreement.
+
+Updated terms should be provided to users when material changes are introduced.
+
+Continued use following an effective revision may constitute acceptance where permitted by applicable law.
+
+## 16. ENTIRE AGREEMENT
+
+This Agreement represents the licensing terms governing the use of SARMS unless superseded by another written agreement signed or otherwise validly accepted by the copyright holder and the relevant user or institution.
+
+If any provision is found unenforceable, the remaining provisions shall continue to apply to the extent permitted by law.
+
+## 17. COPYRIGHT AND CONTACT INFORMATION
+
+**Software:** Student Academic & Records Management System (SARMS)
+
+**Developer and Copyright Holder:** Sam Franco Byiringiro
+
+**Copyright:** © 2026 Sam Franco Byiringiro. All Rights Reserved.
+
+**Project:** SARMS — Student Academic & Records Management System
+
+**Developer GitHub:** https://github.com/Anco-Sam-Franco-B
+
+**License:** Proprietary Software License
+
+---
+
+END OF LICENSE AGREEMENT
+
+Copyright © 2026 Sam Franco Byiringiro. All Rights Reserved.
