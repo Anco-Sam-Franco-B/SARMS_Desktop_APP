@@ -139,7 +139,7 @@
     "aos": "^2.3.4",
     "axios": "^1.21.1",
     "electron-updater": "^6.8.11",
-    "exceljs": "^3.4.0",
+    "exceljs": "^3.10.0",
     "file-saver": "^2.0.5",
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^5.0.9",
